@@ -1,0 +1,27 @@
+{
+  "name": "loginwatch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rm -rf dist && tsc && tsc -p tsconfig.dashboard.json && vite build dashboard --outDir ../dist/dashboard --emptyOutDir",
+    "test": "npm run build && node --test --test-concurrency=1 dist/test/*.test.js",
+    "simulate": "npm run build && node dist/sim/run.js",
+    "bench": "npm run build && node dist/sim/bench.js",
+    "demo": "npm run build && node dist/src/demo/main.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

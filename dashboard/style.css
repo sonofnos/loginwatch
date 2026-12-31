@@ -1,0 +1,9 @@
+body { font: 14px/1.5 ui-monospace, Menlo, monospace; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; background: #0d1117; color: #d0d7de; }
+section { display: flex; gap: 1rem; }
+section div { flex: 1; border: 1px solid #30363d; border-radius: 6px; padding: 1rem; }
+section b { display: block; font-size: 2rem; }
+.block { color: #ff7b72; }
+.challenge { color: #e3b341; }
+.allow { color: #7ee787; }
+table { width: 100%; border-collapse: collapse; }
+td { border-bottom: 1px solid #21262d; padding: 0.3rem 0.5rem; }
